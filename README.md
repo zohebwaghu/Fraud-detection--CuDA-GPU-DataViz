@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GPU-Accelerated Bank Transaction Fraud Detection Analysis
 
 A comprehensive data analysis project using GPU-accelerated computing (RAPIDS cuDF) for bank transaction fraud detection.
@@ -90,3 +91,6 @@ This project is for educational purposes.
 
 Data Analysis Team - Data230 Final Project
 
+=======
+# Fraud-detection--CuDA-GPU-DataViz
+>>>>>>> df0f2867f34955082e24546141988c704509dc70
