@@ -1,0 +1,21 @@
+# GPU-Accelerated Data Analysis Requirements
+# 
+# Note: For GPU support (cuDF, CuPy), conda installation is recommended.
+# See environment.yml or install_cuda.sh for GPU setup.
+#
+# CPU fallback dependencies (always required):
+pandas>=1.5.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# GPU dependencies (optional - install via conda for best compatibility)
+# cudf-cu11  # For CUDA 11.x (install via: pip install cudf-cu11)
+# cudf-cu12  # For CUDA 12.x (install via: pip install cudf-cu12)
+# cupy-cuda11x  # For CUDA 11.x (install via: pip install cupy-cuda11x)
+# cupy-cuda12x  # For CUDA 12.x (install via: pip install cupy-cuda12x)
+
+# Jupyter notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0
+

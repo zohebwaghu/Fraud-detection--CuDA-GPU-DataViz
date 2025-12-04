@@ -1,0 +1,21 @@
+name: data230_fraud_detection
+channels:
+  - rapidsai
+  - conda-forge
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10
+  - cudf=23.08
+  - cupy
+  - cudatoolkit=11.8
+  - pandas>=1.5.0
+  - numpy>=1.21.0
+  - matplotlib>=3.5.0
+  - seaborn>=0.12.0
+  - jupyter>=1.0.0
+  - ipykernel>=6.0.0
+  - pip
+  - pip:
+    # Additional pip packages if needed
+
